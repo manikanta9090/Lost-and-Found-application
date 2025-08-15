@@ -1,0 +1,46 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html,
+body {
+    max-width: 100vw;
+    overflow-x: hidden;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    color: #222;
+    /* Subtle multi-layer gradient background for depth */
+    background: radial-gradient(1200px 600px at 10% -10%, rgba(42, 82, 152, 0.12), transparent 60%), radial-gradient(1000px 500px at 110% 20%, rgba(30, 60, 114, 0.12), transparent 60%), linear-gradient(180deg, #f6f8fc 0%, #eef2f9 100%);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+
+/* Smooth animations globally */
+
+:root {
+    --elev-shadow: 0 10px 30px rgba(30, 60, 114, 0.18), 0 6px 12px rgba(42, 82, 152, 0.12);
+    --elev-shadow-lg: 0 16px 40px rgba(30, 60, 114, 0.22), 0 8px 16px rgba(42, 82, 152, 0.12);
+    --glass-bg: rgba(255, 255, 255, 0.66);
+    --glass-border: rgba(255, 255, 255, 0.45);
+    --glass-outline: rgba(42, 82, 152, 0.08);
+    --primary-start: #2a5298;
+    --primary-end: #1e3c72;
+}
+
+@media (prefers-color-scheme: dark) {
+    html {
+        color-scheme: dark;
+    }
+}

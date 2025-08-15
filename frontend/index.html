@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>College Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>College Lost & Found</h1>
+    <section id="post-section">
+        <h2>Post Lost/Found Item</h2>
+        <form id="item-form">
+            <input type="text" id="title" placeholder="Title" required>
+            <input type="text" id="description" placeholder="Description" required>
+            <select id="type" required>
+        <option value="">Select Type</option>
+        <option value="lost">Lost</option>
+        <option value="found">Found</option>
+      </select>
+            <input type="text" id="itemType" placeholder="Item Type (e.g. ID card, book)" required>
+            <input type="text" id="contact" placeholder="Contact (optional)">
+            <button type="submit">Post</button>
+        </form>
+    </section>
+    <section id="filter-section">
+        <h2>Filter Items</h2>
+        <select id="filter-type">
+      <option value="">All</option>
+      <option value="lost">Lost</option>
+      <option value="found">Found</option>
+    </select>
+        <input type="text" id="filter-itemType" placeholder="Item Type">
+        <input type="date" id="filter-startDate">
+        <input type="date" id="filter-endDate">
+        <button id="filter-btn">Filter</button>
+    </section>
+    <section id="items-section">
+        <h2>Items</h2>
+        <ul id="items-list"></ul>
+    </section>
+    <script src="app.js"></script>
+</body>
+
+</html>

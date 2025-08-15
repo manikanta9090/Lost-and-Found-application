@@ -1,0 +1,99 @@
+.navbar {
+    background: var(--glass-bg);
+    box-shadow: var(--elev-shadow);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: saturate(140%) blur(10px);
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #2a5298;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 800;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    letter-spacing: 0.3px;
+    text-shadow: 0 2px 12px rgba(42, 82, 152, 0.2);
+}
+
+.logo:hover {
+    color: #1e3c72;
+}
+
+.navLinks {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.link {
+    color: #556075;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s, transform 0.15s ease, text-shadow 0.2s;
+}
+
+.link:hover {
+    color: #2a5298;
+    transform: translateY(-1px);
+    text-shadow: 0 6px 16px rgba(42, 82, 152, 0.18);
+}
+
+.userSection {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.userName {
+    color: #2a5298;
+    font-weight: 600;
+}
+
+.logoutBtn {
+    background: #fee2e2;
+    color: #dc2626;
+    border: none;
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.15);
+}
+
+.logoutBtn:hover {
+    background: #fecaca;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(220, 38, 38, 0.22);
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 1rem;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .navLinks {
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .userSection {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
